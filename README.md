@@ -4,7 +4,10 @@
 [![rank](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b/ridgax/grilled-cheese-one-line/rank.svg)](https://make.fun/bounty/u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b)
 [![reward](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b/ridgax/grilled-cheese-one-line/reward.svg)](https://make.fun/bounty/u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-one-line-recipe-for-the-perfect-grilled-7f00ba6b)
 
-A one-line grilled cheese recipe: mayonnaise crust, Gruyere-cheddar blend, low and slow.
+A one-line grilled cheese recipe a stranger could cook from.
+Mayonnaise on the crust, a Gruyere and cheddar blend inside,
+a pinch of mustard, and four slow minutes a side in the pan.
+The program writes that single sentence to entry.txt.
 
 ## Run it
 
