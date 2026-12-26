@@ -2,6 +2,8 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
+// Mayo on the crust browns evenly and stays crisp longer than butter.
+// Gruyere brings the pull, cheddar brings the bite, mustard wakes both up.
 const LINE =
   "Spread mayonnaise, not butter, on thick sourdough, sandwich 60g grated Gruyere and cheddar with a pinch of mustard, then toast low 4 minutes a side, pressing once, until crisp and molten.";
 
